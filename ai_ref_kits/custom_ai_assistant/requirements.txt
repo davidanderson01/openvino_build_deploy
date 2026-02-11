@@ -7,9 +7,9 @@ nncf==2.15.0
 
 onnx==1.17.0
 onnxruntime==1.20.1
-torch==2.5.1
+torch==2.7.1+cpu
 
-transformers==4.48.3
+transformers==4.53.0
 librosa==0.10.2
 
-gradio==5.23.1
+gradio==5.31.0
