@@ -14,12 +14,12 @@ llama-index-vector-stores-faiss==0.3.0
 langchain-text-splitters==0.3.4
 faiss-cpu==1.9.0
 
-onnx==1.17.0
+onnx==1.21.0
 onnxruntime==1.20.1
 torch==2.7.0
 
-transformers==4.48.3
+transformers==4.53.0
 pymupdf==1.24.10
 pyyaml==6.0.1
 
-gradio==5.23.1
+gradio==6.7.0
