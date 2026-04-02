@@ -4,13 +4,13 @@ openvino==2024.6.0
 nncf==2.14.1
 ultralytics==8.3.38
 numpy==1.26.4
-pillow==11.0.0
+pillow==12.1.1
 opencv-python==4.10.0.84
-onnx==1.17.0
+onnx==1.21.0
 torch==2.5.0
 torchvision==0.20.0
 supervision==0.25.1
-jupyterlab==4.2.5
+jupyterlab==4.4.8
 tqdm==4.66.6
 pycocotools==2.0.8
 cython==3.0.11
